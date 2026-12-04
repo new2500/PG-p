@@ -1,6 +1,5 @@
-迷宫&钥匙
-
-We use DFS to find the valid path, and we set two global variables:  minCount -> set to int.MaxValue and a minPath, which store the shortest path to destination.
+// Maze and Keys - Find shortest path using DFS with key collection
+// We use DFS to find the valid path, and we set two global variables:  minCount -> set to int.MaxValue and a minPath, which store the shortest path to destination.
 A hashSet to store the key, if we meet a lowercase char, we add into the keySet; //If used, we remove that key from the keySet
 
 
